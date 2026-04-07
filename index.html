@@ -14,7 +14,7 @@
   </head>
   <body>
     <div class="page-shell">
-      <header class="site-header" id="siteHeader">
+      <header class="site-header">
         <div class="container nav-row">
           <a href="#" class="brand" aria-label="Mangalam HDPE Pipes">
             <img src="assets/logo-mangalam.png" alt="Mangalam HDPE Pipes" />
@@ -23,7 +23,7 @@
           <nav class="main-nav" aria-label="Main navigation">
             <a href="#">About Us</a>
             <a href="#" class="nav-dropdown">Products <span>⌄</span></a>
-            <a href="#" class="btn btn-primary btn-sm">Contact Us</a>
+            <a href="#contact" class="btn btn-primary btn-sm">Contact Us</a>
           </nav>
         </div>
       </header>
@@ -36,19 +36,14 @@
       </div>
 
       <main>
+        <!-- 1. HERO -->
         <section class="hero-section container">
           <div class="breadcrumb">Products <span>›</span> Two For One Twister</div>
 
           <div class="hero-grid" id="heroGrid">
             <div class="gallery-column">
-              <div
-                class="carousel-stage"
-                id="carouselStage"
-                data-zoom-image="assets/product-main.png"
-              >
-                <!-- <button class="carousel-arrow left" id="prevBtn" aria-label="Previous image">
-                  <span>←</span>
-                </button> -->
+              <div class="carousel-stage" id="carouselStage">
+      
 
                 <img
                   id="mainImage"
@@ -56,33 +51,30 @@
                   alt="Premium HDPE pipe installation"
                 />
 
-                <!-- <button class="carousel-arrow right" id="nextBtn" aria-label="Next image">
-                  <span>→</span>
-                </button> -->
 
                 <div class="zoom-preview" id="zoomPreview" aria-hidden="true">
                   <div class="zoom-preview-inner" id="zoomPreviewInner"></div>
                 </div>
               </div>
 
-              <div class="thumb-row" id="thumbRow" aria-label="Carousel thumbnails">
-                <button class="thumb is-active" data-index="0" aria-label="Thumbnail 1">
-                  <img src="assets/product-main.png" alt="" />
+              <div class="thumb-row">
+                <button class="thumb is-active" data-index="0" type="button" aria-label="Thumbnail 1">
+                  <img src="assets/product-main.png" alt="Thumbnail 1" />
                 </button>
-                <button class="thumb" data-index="1" aria-label="Thumbnail 2">
-                  <img src="assets/product-main.png" alt="" />
+                <button class="thumb" data-index="1" type="button" aria-label="Thumbnail 2">
+                  <img src="assets/product-main.png" alt="Thumbnail 2" />
                 </button>
-                <button class="thumb" data-index="2" aria-label="Thumbnail 3">
-                  <img src="assets/product-main.png" alt="" />
+                <button class="thumb" data-index="2" type="button" aria-label="Thumbnail 3">
+                  <img src="assets/product-main.png" alt="Thumbnail 3" />
                 </button>
-                <button class="thumb" data-index="3" aria-label="Thumbnail 4">
-                  <img src="assets/product-main.png" alt="" />
+                <button class="thumb" data-index="3" type="button" aria-label="Thumbnail 4">
+                  <img src="assets/product-main.png" alt="Thumbnail 4" />
                 </button>
-                <button class="thumb" data-index="4" aria-label="Thumbnail 5">
-                  <img src="assets/product-main.png" alt="" />
+                <button class="thumb" data-index="4" type="button" aria-label="Thumbnail 5">
+                  <img src="assets/product-main.png" alt="Thumbnail 5" />
                 </button>
-                <button class="thumb" data-index="5" aria-label="Thumbnail 6">
-                  <img src="assets/product-main.png" alt="" />
+                <button class="thumb" data-index="5" type="button" aria-label="Thumbnail 6">
+                  <img src="assets/product-main.png" alt="Thumbnail 6" />
                 </button>
               </div>
             </div>
@@ -117,7 +109,7 @@
               </div>
 
               <div class="cta-row">
-                <a href="#" class="btn btn-primary">Get Custom Quote</a>
+                <a href="#contact" class="btn btn-primary">Get Custom Quote</a>
                 <a href="#specs" class="btn btn-outline">View Technical Specs <span>›</span></a>
               </div>
             </div>
@@ -136,6 +128,7 @@
           </div>
         </section>
 
+        <!-- 2. TECHNICAL SPECS -->
         <section class="specs-section" id="specs">
           <div class="container specs-inner">
             <div class="section-copy light-copy">
@@ -170,11 +163,14 @@
             </div>
 
             <div class="specs-action">
-              <a href="#" class="btn btn-outline btn-light">⇩ Download Full Technical Datasheet</a>
+              <a href="#" id="downloadBtn" class="btn btn-outline btn-light" download>
+                ⇩ Download Full Technical Datasheet
+              </a>
             </div>
           </div>
         </section>
 
+        <!-- 3. BENEFITS -->
         <section class="benefits-section container">
           <div class="section-copy dark-copy">
             <h2>Built to Last. Engineered to Perform.</h2>
@@ -189,9 +185,9 @@
               <div class="icon-box">⌂</div>
               <h3>Superior Chemical Resistance</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
 
@@ -199,9 +195,9 @@
               <div class="icon-box">◔</div>
               <h3>Exceptional Flexibility &amp; Durability</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
 
@@ -209,9 +205,9 @@
               <div class="icon-box">▣</div>
               <h3>Leak-Proof Fusion Welding</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
 
@@ -219,9 +215,9 @@
               <div class="icon-box">✳</div>
               <h3>Cost-Effective Long-Term Solution</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
 
@@ -229,9 +225,9 @@
               <div class="icon-box">✳</div>
               <h3>Environmentally Sustainable</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
 
@@ -239,17 +235,481 @@
               <div class="icon-box">✳</div>
               <h3>Certified Quality Assurance</h3>
               <p>
-                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they won't
-                corrode, rust, or scale, ensuring pure water quality and extended service life in aggressive
-                environments.
+                HDPE pipes resist a wide range of chemicals, acids, and alkalis. Unlike metal pipes, they
+                won't corrode, rust, or scale, ensuring pure water quality and extended service life in
+                aggressive environments.
               </p>
             </article>
           </div>
 
           <div class="bottom-cta-wrap">
-            <a href="#" class="btn btn-primary">Request a Quote</a>
+            <a href="#contact" class="btn btn-primary">Request a Quote</a>
           </div>
         </section>
+
+        <!-- 4. FAQ -->
+        <section class="faq-section container">
+          <div class="faq-wrap">
+            <h2><span>Frequently</span> Asked Questions</h2>
+
+            <div class="faq-list">
+              <div class="faq-item is-open">
+                <button class="faq-question" type="button">
+                  <span>What is the purpose of a laser cutter for sheet metal?</span>
+                  <span class="faq-icon">⌃</span>
+                </button>
+                <div class="faq-answer">
+                  It is designed to cut various types of sheet metal with precision, allowing for intricate
+                  designs and shapes that are essential in manufacturing processes.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" type="button">
+                  <span>What are the benefits of using aluminum tubing in manufacturing?</span>
+                  <span class="faq-icon">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Aluminum tubing is lightweight, corrosion-resistant, easy to fabricate, and widely used
+                  across industrial and commercial applications.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" type="button">
+                  <span>How is aluminum tubing produced?</span>
+                  <span class="faq-icon">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  It is typically produced through extrusion, drawing, and finishing processes depending on
+                  the required dimensions and application.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" type="button">
+                  <span>What are the common applications of aluminum tubing?</span>
+                  <span class="faq-icon">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Common applications include construction, transport systems, machinery frames, aerospace,
+                  packaging, and industrial structures.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" type="button">
+                  <span>Can aluminum tubing be customized?</span>
+                  <span class="faq-icon">⌄</span>
+                </button>
+                <div class="faq-answer">
+                  Yes. It can be customized in thickness, diameter, finish, alloy, and fabrication method
+                  to match specific production requirements.
+                </div>
+              </div>
+            </div>
+
+            <div class="catalog-strip">
+              <div class="catalog-copy">
+                <h3>Want us to email the entire catalogue?</h3>
+                <p>Enter your email and an expert will share the catalogue with you.</p>
+              </div>
+
+              <form class="catalog-form">
+                <input type="email" placeholder="Email Address" />
+                <button type="submit" class="btn btn-primary btn-catalog">Request Catalogue</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. APPLICATIONS -->
+        <section class="applications-section container">
+          <div class="applications-head">
+            <div class="section-copy dark-copy apps-copy">
+              <h2>Versatile Applications Across Industries</h2>
+              <p>
+                From technical textiles to packaging materials, our precision-engineered machinery delivers
+                superior performance across diverse applications.
+              </p>
+            </div>
+
+            <div class="apps-nav">
+              <button class="apps-arrow" id="appsPrevBtn" type="button" aria-label="Previous applications">←</button>
+              <button class="apps-arrow" id="appsNextBtn" type="button" aria-label="Next applications">→</button>
+            </div>
+          </div>
+
+          <div class="applications-track-wrap">
+            <div class="applications-track" id="applicationsTrack">
+              <article class="application-card">
+                <img src="assets/product-main.png" alt="Fishnet Manufacturing" />
+                <div class="application-overlay">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>
+                    High-performance twisting solutions for packaging yarn, strapping materials, and
+                    reinforcement threads used in modern packaging applications.
+                  </p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="assets/product-main.png" alt="Fishnet Manufacturing" />
+                <div class="application-overlay">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>
+                    High-performance twisting solutions for packaging yarn, strapping materials, and
+                    reinforcement threads used in modern packaging applications.
+                  </p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="assets/product-main.png" alt="Fishnet Manufacturing" />
+                <div class="application-overlay">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>
+                    High-performance twisting solutions for packaging yarn, strapping materials, and
+                    reinforcement threads used in modern packaging applications.
+                  </p>
+                </div>
+              </article>
+
+              <article class="application-card">
+                <img src="assets/product-main.png" alt="Fishnet Manufacturing" />
+                <div class="application-overlay">
+                  <h3>Fishnet Manufacturing</h3>
+                  <p>
+                    High-performance twisting solutions for packaging yarn, strapping materials, and
+                    reinforcement threads used in modern packaging applications.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. PROCESS -->
+        <section class="process-section container">
+          <div class="process-heading">
+            <h2>Advanced HDPE Pipe Manufacturing<br />Process</h2>
+            <p>
+              Our state-of-the-art extrusion technology ensures consistent quality, optimal material
+              properties, and dimensional accuracy in every pipe we manufacture.
+            </p>
+          </div>
+
+          <div class="process-card">
+            <div class="process-tabs">
+              <button class="process-tab is-active" type="button" data-step="0">Raw Material</button>
+              <button class="process-tab" type="button" data-step="1">Extrusion</button>
+              <button class="process-tab" type="button" data-step="2">Cooling</button>
+              <button class="process-tab" type="button" data-step="3">Sizing</button>
+              <button class="process-tab" type="button" data-step="4">Quality Control</button>
+              <button class="process-tab" type="button" data-step="5">Marking</button>
+              <button class="process-tab" type="button" data-step="6">Cutting</button>
+              <button class="process-tab" type="button" data-step="7">Packaging</button>
+            </div>
+
+            <div class="process-body">
+              <div class="process-copy" id="processContent">
+                <h3>High-Grade Raw Material Selection</h3>
+                <p>
+                  Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains
+                  perfect roundness and wall thickness uniformity.
+                </p>
+
+                <ul class="process-points">
+                  <li>PE100 grade material</li>
+                  <li>Optimal molecular weight distribution</li>
+                </ul>
+              </div>
+
+              <div class="process-media-wrap">
+                <button class="process-media-arrow" type="button" aria-label="Previous process image">←</button>
+                <img
+                  id="processImage"
+                  src="assets/product-main.png"
+                  alt="Advanced HDPE pipe manufacturing process"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. TESTIMONIALS -->
+        <section class="testimonials-section container">
+          <div class="testimonials-heading">
+            <h2>Trusted Performance. Proven Results</h2>
+            <p>
+              From innovative Two-For-One Twisters to specialized heat setting machines, we deliver
+              complete solutions for modern textile manufacturing.
+            </p>
+          </div>
+
+          <div class="testimonial-row">
+            <article class="testimonial-card">
+              <div class="quote-icon">“</div>
+              <h3>Excellent support for specialized applications.</h3>
+              <p>
+                The durability and performance of Meera's fishnet processing equipment has significantly
+                improved our marine product quality. Excellent support for specialized applications.
+              </p>
+              <div class="testimonial-user">
+                <span class="user-dot"></span>
+                <div>
+                  <strong>Carlos Mendoza</strong>
+                  <span>Operations Manager</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-icon">“</div>
+              <h3>Excellent support for specialized applications.</h3>
+              <p>
+                The durability and performance of Meera's fishnet processing equipment has significantly
+                improved our marine product quality. Excellent support for specialized applications.
+              </p>
+              <div class="testimonial-user">
+                <span class="user-dot"></span>
+                <div>
+                  <strong>Carlos Mendoza</strong>
+                  <span>Operations Manager</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-icon">“</div>
+              <h3>Excellent support for specialized applications.</h3>
+              <p>
+                The durability and performance of Meera's fishnet processing equipment has significantly
+                improved our marine product quality. Excellent support for specialized applications.
+              </p>
+              <div class="testimonial-user">
+                <span class="user-dot"></span>
+                <div>
+                  <strong>Carlos Mendoza</strong>
+                  <span>Operations Manager</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="quote-icon">“</div>
+              <h3>Provides the exact specifications we need!</h3>
+              <p>
+                For our technical textile applications, Meera's specialized machinery provides the exact
+                specifications we need. Their understanding of automotive textile requirements is exceptional.
+              </p>
+              <div class="testimonial-user">
+                <span class="user-dot"></span>
+                <div>
+                  <strong>Rajesh Kumar</strong>
+                  <span>Manufacturing Head</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 7. PORTFOLIO -->
+        <section class="portfolio-section container">
+          <div class="portfolio-heading">
+            <h2>Complete Piping Solutions Portfolio</h2>
+            <p>
+              From innovative Two-For-One Twisters to specialized heat setting machines, we deliver
+              complete solutions for modern textile manufacturing.
+            </p>
+          </div>
+
+          <div class="portfolio-grid">
+            <article class="portfolio-card">
+              <h3>HDPE Fittings &amp; Accessories</h3>
+              <p>
+                Complete range of electrofusion and butt fusion fittings, including elbows, tees,
+                reducers, and couplers for seamless pipe connections.
+              </p>
+              <img src="assets/portfolio-1.png" alt="HDPE Fittings and Accessories" />
+              <a href="#" class="portfolio-link">Learn More</a>
+            </article>
+
+            <article class="portfolio-card">
+              <h3>Professional Installation Services</h3>
+              <p>
+                Expert installation and fusion welding services ensuring optimal system performance,
+                compliance with standards, and long-term reliability.
+              </p>
+              <img src="assets/portfolio-2.png" alt="Professional Installation Services" />
+              <a href="#" class="portfolio-link">Learn More</a>
+            </article>
+
+            <article class="portfolio-card">
+              <h3>PE-RT Heating Pipes</h3>
+              <p>
+                Polyethylene of Raised Temperature resistance pipes ideal for underfloor heating,
+                radiator connections, and hot water applications.
+              </p>
+              <img src="assets/portfolio-1.png" alt="PE-RT Heating Pipes" />
+              <a href="#" class="portfolio-link">Learn More</a>
+            </article>
+          </div>
+
+          <div class="portfolio-cta">
+            <div>
+              <h3>Didn't find what <span>you're looking for?</span></h3>
+              <p>Talk to our experts for custom solutions and tailored guidance.</p>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-expert">💬 Talk to an Expert</a>
+          </div>
+        </section>
+
+        <!-- 8. RESOURCES -->
+        <section class="resources-section container">
+          <div class="resources-heading">
+            <h2>Resources &amp; Downloads</h2>
+            <p>
+              Get all the technical documentation and resources you need to make informed decisions
+              about our HDPE piping solutions.
+            </p>
+          </div>
+
+          <div class="resources-card">
+            <div class="resource-row">
+              <span>HDPE Pipe Installation Manual (PDF)</span>
+              <a
+                href="#"
+                class="resource-download"
+                data-file="assets/installation-manual.pdf"
+                data-name="HDPE-Pipe-Installation-Manual.pdf"
+              >
+                Download PDF ⇩
+              </a>
+            </div>
+
+            <div class="resource-row">
+              <span>Maintenance &amp; Inspection Handbook (PDF)</span>
+              <a
+                href="#"
+                class="resource-download"
+                data-file="assets/maintenance-handbook.pdf"
+                data-name="Maintenance-Inspection-Handbook.pdf"
+              >
+                Download PDF ⇩
+              </a>
+            </div>
+
+            <div class="resource-row">
+              <span>Engineering Specifications Sheet (PDF)</span>
+              <a
+                href="#"
+                class="resource-download"
+                data-file="assets/engineering-specifications.pdf"
+                data-name="Engineering-Specifications-Sheet.pdf"
+              >
+                Download PDF ⇩
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. CONTACT -->
+        <section class="contact-section container" id="contact">
+          <div class="contact-panel">
+            <div class="contact-copy">
+              <h2>Ready to Transform Your Textile Manufacturing?</h2>
+              <p>
+                Get a personalized consultation and quote for machinery solutions tailored
+                to your specific production requirements.
+              </p>
+
+              <div class="contact-divider"></div>
+
+              <small>
+                For immediate assistance, feel free to give us a direct call at +91-XXX-XXX-XXXX.
+                You can also send us a quick email at info@meeraind.com
+              </small>
+            </div>
+
+            <form class="contact-form">
+              <h3>Contact Us Today</h3>
+              <input type="text" placeholder="Full Name" />
+              <input type="text" placeholder="Company Name" />
+              <input type="email" placeholder="Email Address" />
+
+              <div class="contact-phone">
+                <span>+91</span>
+                <input type="tel" placeholder="7003026616" />
+              </div>
+
+              <button type="submit" class="btn btn-dark">Request Custom Quote</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-section container">
+          <div class="footer-top-card">
+            <img src="assets/logo-mangalam.png" alt="Mangalam HDPE Pipes" />
+
+            <div class="footer-brand-copy">
+              Premium <span>HDPE Pipes &amp; Fittings</span><br />
+              Manufacturer in South India
+            </div>
+          </div>
+
+          <div class="footer-grid">
+            <div class="footer-col">
+              <h4>About Us</h4>
+              <a href="#">About Us</a>
+            </div>
+
+            <div class="footer-col">
+              <h4>Categories</h4>
+              <a href="#">Packaging Industry Solutions</a>
+              <a href="#">Fishnet Manufacturing</a>
+              <a href="#">PPFM/Tapes and Twines</a>
+              <a href="#">FIBC and Woven Sack</a>
+              <a href="#">Carpet and Rugs Industry</a>
+              <a href="#">Technical Textiles</a>
+            </div>
+
+            <div class="footer-col">
+              <h4>Products</h4>
+              <a href="#">Two For One Twister</a>
+              <a href="#">TPRS Twister Machine</a>
+              <a href="#">Ring Twisting Machines</a>
+              <a href="#">Covering Machines</a>
+              <a href="#">Heat Setting Equipment</a>
+              <a href="#">Servo Controlled Winders</a>
+            </div>
+
+            <div class="footer-col footer-contact">
+              <h4>Contact</h4>
+              <a href="#">2126, Road No. 2, GIDC Sachin, Surat - 394 230 Gujarat, India</a>
+              <a href="#">+91-XXX-XXX-XXXX</a>
+              <a href="#">info@meeraind.com</a>
+              <a href="#">support@meeraind.com</a>
+
+              <div class="footer-socials">
+                <a href="#">in</a>
+                <a href="#">𝕏</a>
+                <a href="#">◎</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <span>Copyright © 2025 Meera Industries Limited | All Rights Reserved</span>
+
+            <div class="footer-links">
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Sitemap</a>
+            </div>
+          </div>
+        </footer>
       </main>
     </div>
 
